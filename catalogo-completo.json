@@ -1,0 +1,547 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Letrero 15 Años",
+      "description": "Todos nuestros letreros hechos para toda ocasión y negocio",
+      "price": 180000,
+      "imageUrl": "./assets/15_años.png",
+      "medidas": "60 x 40 cm",
+      "category": "eventos"
+    },
+    {
+      "id": 2,
+      "name": "Letrero Abierto",
+      "description": "A la hora de iluminar tu negocio Siempre La Mejor Opción",
+      "price": 120000,
+      "imageUrl": "./assets/abierto.png",
+      "medidas": "50 x 20 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 3,
+      "name": "Árbol Decorativo",
+      "description": "Iluminación de cualquier tipo de imagen decorativa",
+      "price": 100000,
+      "imageUrl": "./assets/arbol.png",
+      "medidas": "40 x 60 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 4,
+      "name": "Bar Panel Triple",
+      "description": "Di lo que necesites con nuestros letreros hechos a medida",
+      "price": 200000,
+      "imageUrl": "./assets/bar1.jpg",
+      "medidas": "3 paneles 60(max) x 30 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 5,
+      "name": "PlayStation Logo",
+      "description": "Para toda decoración Gamer",
+      "price": 120000,
+      "imageUrl": "./assets/ps.png",
+      "medidas": "50 x 30 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 6,
+      "name": "Bar Letrero Grande",
+      "description": "Di lo que quieras con nuestros letreros para tu negocio",
+      "price": 230000,
+      "imageUrl": "./assets/bar2.jpg",
+      "medidas": "60 x 80 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 7,
+      "name": "Bar Decorativo",
+      "description": "Un lugar más iluminado es un sitio más agradable",
+      "price": 200000,
+      "imageUrl": "./assets/bar3.jpg",
+      "medidas": "60 x 60 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 8,
+      "name": "Bomba Decorativa",
+      "description": "Decoración para tu hijo o hija hogar y más",
+      "price": 150000,
+      "imageUrl": "./assets/bomba.jpg",
+      "medidas": "50 x 50 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 9,
+      "name": "Spiderman",
+      "description": "Sorprende a tu hijo o hija con un bello letrero de superhéroe",
+      "price": 180000,
+      "imageUrl": "./assets/spiderman.jpg",
+      "medidas": "40 x 50 cm",
+      "category": "heroes"
+    },
+    {
+      "id": 10,
+      "name": "Hamburguesa Grande",
+      "description": "Cualquier letrero es indispensable para que tu negocio sea reconocido",
+      "price": 250000,
+      "imageUrl": "./assets/burguer.jpg",
+      "medidas": "80 x 80 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 11,
+      "name": "Hamburguesa Mediana",
+      "description": "Ilumina tu negocio y llama la atención de tus clientes",
+      "price": 200000,
+      "imageUrl": "./assets/burguer1.jpg",
+      "medidas": "80 x 60 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 12,
+      "name": "Gato Decorativo",
+      "description": "Adorna tu cuarto u hogar con la iluminación que tú desees",
+      "price": 150000,
+      "imageUrl": "./assets/cat.jpg",
+      "medidas": "60 x 50 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 13,
+      "name": "Escudo",
+      "description": "Ambientamos cualquier negocio también para tus espacios de juego",
+      "price": 300000,
+      "imageUrl": "./assets/escudo.jpg",
+      "medidas": "80 x 50 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 14,
+      "name": "Letrero Personalizado 1",
+      "description": "Ilumina tu marca, tu apodo, tu nickname",
+      "price": 160000,
+      "imageUrl": "./assets/letra1.png",
+      "medidas": "60 x 50 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 15,
+      "name": "Fondo Decorativo",
+      "description": "Danos tus ideas y las hacemos realidad",
+      "price": 100000,
+      "imageUrl": "./assets/fondo.jpg",
+      "medidas": "60 x 30 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 16,
+      "name": "Letrero 3",
+      "description": "Algo que ilumine y alegre tu cuarto",
+      "price": 130000,
+      "imageUrl": "./assets/letra3.jpg",
+      "medidas": "60 x 20 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 17,
+      "name": "Goku",
+      "description": "Regala a ese amor lo que más le gusta",
+      "price": 200000,
+      "imageUrl": "./assets/goku.jpg",
+      "medidas": "60 x 60 cm",
+      "category": "anime"
+    },
+    {
+      "id": 18,
+      "name": "Halloween 1",
+      "description": "Decora tus épocas favoritas con estilo",
+      "price": 120000,
+      "imageUrl": "./assets/hall1.jpg",
+      "medidas": "40 x 30 cm",
+      "category": "eventos"
+    },
+    {
+      "id": 19,
+      "name": "Letrero 6",
+      "description": "Sin miedo a que se dañe por el agua, aquí lo impermeabilizamos",
+      "price": 200000,
+      "imageUrl": "./assets/letra6.jpg",
+      "medidas": "60 x 20 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 20,
+      "name": "Letrero 7",
+      "description": "Deja que tu marca ilumine a tus clientes",
+      "price": 200000,
+      "imageUrl": "./assets/letra7.jpg",
+      "medidas": "60 x 20 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 21,
+      "name": "Hongo Mario",
+      "description": "Otro pequeño regalo que puedes dar",
+      "price": 160000,
+      "imageUrl": "./assets/hongo.png",
+      "medidas": "60 x 20 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 22,
+      "name": "Letrero 2",
+      "description": "Que siempre brille tu nombre",
+      "price": 130000,
+      "imageUrl": "./assets/letra2.jpg",
+      "medidas": "60 x 20 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 23,
+      "name": "Yoshi",
+      "description": "Ilumina tus espacios",
+      "price": 220000,
+      "imageUrl": "./assets/yoshi.jpg",
+      "medidas": "60 x 20 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 24,
+      "name": "Link",
+      "description": "Lo que sueñes, lo hacemos realidad",
+      "price": 160000,
+      "imageUrl": "./assets/link.jpg",
+      "medidas": "60 x 20 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 25,
+      "name": "Pizza Grande",
+      "description": "Haz que tu negocio crezca y sea más visible",
+      "price": 450000,
+      "imageUrl": "./assets/pizza.png",
+      "medidas": "80 x 100 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 26,
+      "name": "Logo 1",
+      "description": "Danos tu logo, tu diseño y lo iluminamos",
+      "price": 180000,
+      "imageUrl": "./assets/logo1.jpg",
+      "medidas": "80 x 50 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 27,
+      "name": "Logo 2",
+      "description": "Dilo con amor y luz",
+      "price": 130000,
+      "imageUrl": "./assets/logo2.jpg",
+      "medidas": "60 x 20 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 28,
+      "name": "Logo 3",
+      "description": "Informa a tus clientes de todo en tu negocio",
+      "price": 140000,
+      "imageUrl": "./assets/logo3.jpg",
+      "medidas": "50 x 30 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 29,
+      "name": "Control Gamer",
+      "description": "Llama a esos players a tu negocio",
+      "price": 160000,
+      "imageUrl": "./assets/mando.jpg",
+      "medidas": "50 x 50 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 30,
+      "name": "Mickey Mouse",
+      "description": "No importa qué tan difícil parezca, siempre se puede hacer real",
+      "price": 270000,
+      "imageUrl": "./assets/mickey.jpg",
+      "medidas": "100 x 60 cm",
+      "category": "disney"
+    },
+    {
+      "id": 31,
+      "name": "Navidad 1",
+      "description": "Para que festejes la Navidad bien iluminada",
+      "price": 130000,
+      "imageUrl": "./assets/navidad1.jpg",
+      "medidas": "50 x 40 cm",
+      "category": "eventos"
+    },
+    {
+      "id": 32,
+      "name": "Cerdito",
+      "description": "Todo lo que quieras iluminar siempre se puede",
+      "price": 130000,
+      "imageUrl": "./assets/pig.jpg",
+      "medidas": "60 x 40 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 33,
+      "name": "Pantera Rosa",
+      "description": "Claro que no falte aquella caricatura que marcó esa infancia",
+      "price": 160000,
+      "imageUrl": "./assets/pink.jpg",
+      "medidas": "60 x 30 cm",
+      "category": "disney"
+    },
+    {
+      "id": 34,
+      "name": "Piña",
+      "description": "Decoración tropical y divertida",
+      "price": 130000,
+      "imageUrl": "./assets/piña.jpg",
+      "medidas": "30 x 40 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 35,
+      "name": "Halloween 2",
+      "description": "Ilumina tus festividades favoritas",
+      "price": 160000,
+      "imageUrl": "./assets/hall2.jpg",
+      "medidas": "70 x 50 cm",
+      "category": "eventos"
+    },
+    {
+      "id": 36,
+      "name": "Fantasma",
+      "description": "Zona Gamer Active",
+      "price": 150000,
+      "imageUrl": "./assets/fantasma.jpg",
+      "medidas": "50 x 50 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 37,
+      "name": "Logo 4",
+      "description": "Enmarca tu logo, tu nickname, tu frase favorita o palabra favorita",
+      "price": 140000,
+      "imageUrl": "./assets/logo4.jpg",
+      "medidas": "60 x 30 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 38,
+      "name": "Logo 5",
+      "description": "Zona Gamer Active",
+      "price": 170000,
+      "imageUrl": "./assets/logo5.jpg",
+      "medidas": "80 x 60 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 39,
+      "name": "Logo 6",
+      "description": "Espanta en Noche de Brujas",
+      "price": 200000,
+      "imageUrl": "./assets/logo6.jpg",
+      "medidas": "80 x 80 cm",
+      "category": "eventos"
+    },
+    {
+      "id": 40,
+      "name": "Logo 7",
+      "description": "Lindos adornos luminosos para tu hogar",
+      "price": 200000,
+      "imageUrl": "./assets/logo7.jpg",
+      "medidas": "40 x 60 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 41,
+      "name": "Logo 8",
+      "description": "Tu idea, nuestro trabajo principal",
+      "price": 120000,
+      "imageUrl": "./assets/logo8.jpg",
+      "medidas": "20 x 60 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 42,
+      "name": "Logo 9",
+      "description": "Disfruta decorando tu zona gamer con mucha elegancia",
+      "price": 80000,
+      "imageUrl": "./assets/logo9.jpg",
+      "medidas": "50 x 20 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 43,
+      "name": "Logo 10",
+      "description": "Cualquier idea que desees siempre será puesta en marcha",
+      "price": 120000,
+      "imageUrl": "./assets/logo10.jpg",
+      "medidas": "40 x 50 cm",
+      "category": "personalizado"
+    },
+    {
+      "id": 44,
+      "name": "Logo 11",
+      "description": "Sé la envidia en tu hogar iluminado",
+      "price": 120000,
+      "imageUrl": "./assets/logo11.jpg",
+      "medidas": "40 x 40 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 45,
+      "name": "Cerdito 2",
+      "description": "Un bello detalle para el hogar o regalar",
+      "price": 130000,
+      "imageUrl": "./assets/pig2.jpg",
+      "medidas": "40 x 60 cm",
+      "category": "decoracion"
+    },
+    {
+      "id": 46,
+      "name": "Control Gaming",
+      "description": "Un buen detalle para tu zona gamer",
+      "price": 110000,
+      "imageUrl": "./assets/control.jpg",
+      "medidas": "40 x 40 cm",
+      "category": "gamer"
+    },
+    {
+      "id": 47,
+      "name": "Bowling",
+      "description": "Diseños en alto color",
+      "price": 180000,
+      "imageUrl": "./assets/boli.jpeg",
+      "medidas": "100 x 30 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 48,
+      "name": "Coffee 1",
+      "description": "Perfecto para cafeterías",
+      "price": 130000,
+      "imageUrl": "./assets/coffe.png",
+      "medidas": "40 x 36 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 49,
+      "name": "Coffee 3",
+      "description": "Ilumina tu cafetería",
+      "price": 120000,
+      "imageUrl": "./assets/coffe3.png",
+      "medidas": "32 x 42 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 50,
+      "name": "Coffee 2",
+      "description": "Señalización para tu café",
+      "price": 110000,
+      "imageUrl": "./assets/coffe2.png",
+      "medidas": "40 x 30 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 51,
+      "name": "Baños",
+      "description": "Individualmente puede tener un costo de 130.000",
+      "price": 240000,
+      "imageUrl": "./assets/banos.png",
+      "medidas": "40 x 25 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 52,
+      "name": "Nails",
+      "description": "Decora tu bello negocio",
+      "price": 150000,
+      "imageUrl": "./assets/uñas.png",
+      "medidas": "80 x 40 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 53,
+      "name": "Love",
+      "description": "Dilo Con Amor",
+      "price": 130000,
+      "imageUrl": "./assets/love.png",
+      "medidas": "63 x 38 cm",
+      "category": "amor"
+    },
+    {
+      "id": 54,
+      "name": "Love 1",
+      "description": "Dilo Con Amor",
+      "price": 190000,
+      "imageUrl": "./assets/love1.jpeg",
+      "medidas": "90 x 40 cm",
+      "category": "amor"
+    },
+    {
+      "id": 55,
+      "name": "Deadpool",
+      "description": "Ilumina a tu super héroe",
+      "price": 150000,
+      "imageUrl": "./assets/pool.jpeg",
+      "medidas": "40 x 40 cm",
+      "category": "heroes"
+    },
+    {
+      "id": 56,
+      "name": "Deadpool 1",
+      "description": "Ilumina a tu super héroe",
+      "price": 100000,
+      "imageUrl": "./assets/pool1.jpeg",
+      "medidas": "40 x 30 cm",
+      "category": "heroes"
+    },
+    {
+      "id": 57,
+      "name": "Deadpool 2",
+      "description": "Ilumina a tu super héroe",
+      "price": 200000,
+      "imageUrl": "./assets/pool2.jpeg",
+      "medidas": "50 x 50 cm",
+      "category": "heroes"
+    },
+    {
+      "id": 58,
+      "name": "Hot Dog",
+      "description": "Ilumina lo que vendes",
+      "price": 80000,
+      "imageUrl": "./assets/hot.jpeg",
+      "medidas": "40 x 20 cm",
+      "category": "negocio"
+    },
+    {
+      "id": 59,
+      "name": "Hot Dog 1",
+      "description": "Tus negocios bien iluminados",
+      "price": 90000,
+      "imageUrl": "./assets/hot1.jpeg",
+      "medidas": "40 x 20 cm",
+      "category": "negocio"
+    }
+  ],
+  "categories": [
+    {"id": "todos", "name": "Todos"},
+    {"id": "negocio", "name": "Negocios"},
+    {"id": "gamer", "name": "Gamer"},
+    {"id": "decoracion", "name": "Decoración"},
+    {"id": "personalizado", "name": "Personalizado"},
+    {"id": "eventos", "name": "Eventos"},
+    {"id": "heroes", "name": "Superhéroes"},
+    {"id": "amor", "name": "Amor"},
+    {"id": "anime", "name": "Anime"},
+    {"id": "disney", "name": "Disney"}
+  ]
+}
